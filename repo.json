@@ -1,0 +1,27 @@
+[
+  {
+    "Author": "Codex",
+    "Name": "青魔法图鉴",
+    "InternalName": "BlueBook",
+    "AssemblyVersion": "1.0.0.0",
+    "Description": "按青魔法书编号查询 124 个技能的学习地点、打法与图腾条件。自动读取当前角色的学习进度。输入 /bluebook 打开。",
+    "Punchline": "青魔法收集进度、未学习筛选与学习指南",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Tags": [
+      "青魔法师",
+      "青魔法",
+      "图鉴"
+    ],
+    "RepoUrl": "https://github.com/ConralNoy/DalamudPlugins",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LoadPriority": 0,
+    "DownloadLinkInstall": "https://github.com/ConralNoy/DalamudPlugins/releases/download/BlueBook-v1.0.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/ConralNoy/DalamudPlugins/releases/download/BlueBook-v1.0.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/ConralNoy/DalamudPlugins/releases/download/BlueBook-v1.0.0.0/latest.zip",
+    "DownloadCount": 0,
+    "LastUpdate": 1797685438,
+    "Changelog": "收录 124 个青魔法，支持按角色学习状态筛选。"
+  }
+]
