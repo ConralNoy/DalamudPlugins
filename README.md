@@ -6,7 +6,7 @@
 https://raw.githubusercontent.com/ConralNoy/DalamudPlugins/main/repo.json
 ```
 
-打开插件安装器，刷新后搜索「青魔法图鉴」。如果之前通过开发插件路径加载过同名插件，请先停用开发版，以免重复加载。
+打开插件安装器，刷新后搜索「青魔法图鉴」或「S 怪触发手册」。如果之前通过开发插件路径加载过同名插件，请先停用开发版，以免重复加载。
 
 ## 青魔法图鉴 · BlueBook
 
@@ -23,3 +23,19 @@ https://raw.githubusercontent.com/ConralNoy/DalamudPlugins/main/repo.json
 插件在本地读取角色状态，不上传进度。已做离线界面与数据映射测试，真实角色的学习状态尚待游戏内验证。
 
 [版本与下载](https://github.com/ConralNoy/DalamudPlugins/releases) · [学习资料](https://thewakingsands.github.io/blue-mage/) · [青魔法清单](https://eorzea-weather.com/zh/blue-mage)
+
+## S 怪触发手册 · SGuide
+
+适配国服 Dalamud API 15。收录 2.0～7.0 的 47 只常规 S 和 3 只特殊 SS，支持按版本、怪名、地图和触发方式查询，可收藏并复制条件。
+
+| 指令 | 用途 |
+| --- | --- |
+| `/sguide` | 打开或关闭手册 |
+| `/sguide 7.0` | 查看指定版本 |
+| `/sguide 红玉海` | 查询地图 |
+| `/sguide SS` | 查看特殊恶名精英 |
+| `/sguide 收藏` | 打开收藏列表 |
+
+本手册供离线查询，不追踪刷新冷却和击杀进度。已通过离线界面测试，尚未在游戏内实测。
+
+[狩猎资料](https://ff14.huijiwiki.com/wiki/怪物狩猎) · [S 怪触发指南](https://ff14.huijiwiki.com/wiki/用户笔记:S级恶名精英狩猎与触发指南)
