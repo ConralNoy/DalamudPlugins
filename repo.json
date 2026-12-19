@@ -1,9 +1,9 @@
 [
   {
-    "Author": "Codex",
+    "Author": "phrolova",
     "Name": "青魔法图鉴",
     "InternalName": "BlueBook",
-    "AssemblyVersion": "1.0.0.0",
+    "AssemblyVersion": "1.0.1.0",
     "Description": "按青魔法书编号查询 124 个技能的学习地点、打法与图腾条件。自动读取当前角色的学习进度。输入 /bluebook 打开。",
     "Punchline": "青魔法收集进度、未学习筛选与学习指南",
     "ApplicableVersion": "any",
@@ -17,18 +17,19 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LoadPriority": 0,
-    "DownloadLinkInstall": "https://github.com/ConralNoy/DalamudPlugins/releases/download/BlueBook-v1.0.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/ConralNoy/DalamudPlugins/releases/download/BlueBook-v1.0.0.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/ConralNoy/DalamudPlugins/releases/download/BlueBook-v1.0.0.0/latest.zip",
+    "DownloadLinkInstall": "https://github.com/ConralNoy/DalamudPlugins/releases/download/BlueBook-v1.0.1.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/ConralNoy/DalamudPlugins/releases/download/BlueBook-v1.0.1.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/ConralNoy/DalamudPlugins/releases/download/BlueBook-v1.0.1.0/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1797685438,
-    "Changelog": "收录 124 个青魔法，支持按角色学习状态筛选。"
+    "LastUpdate": 1797686064,
+    "Changelog": "作者更新为 phrolova，新增专属插件图标。插件功能与指令保持不变。",
+    "IconUrl": "https://raw.githubusercontent.com/ConralNoy/DalamudPlugins/main/icons/BlueBook.png"
   },
   {
-    "Author": "Codex",
+    "Author": "phrolova",
     "Name": "S 怪触发手册",
     "InternalName": "SGuide",
-    "AssemblyVersion": "1.1.0.0",
+    "AssemblyVersion": "1.1.1.0",
     "Description": "国服 2.0 至 7.0 野外狩猎触发条件。输入 /sguide 或 /sguide 地图名。",
     "Punchline": "分版本查询 S 与 SS，支持收藏和复制触发条件。",
     "ApplicableVersion": "any",
@@ -41,11 +42,12 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LoadPriority": 0,
-    "DownloadLinkInstall": "https://github.com/ConralNoy/DalamudPlugins/releases/download/SGuide-v1.1.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/ConralNoy/DalamudPlugins/releases/download/SGuide-v1.1.0.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/ConralNoy/DalamudPlugins/releases/download/SGuide-v1.1.0.0/latest.zip",
+    "DownloadLinkInstall": "https://github.com/ConralNoy/DalamudPlugins/releases/download/SGuide-v1.1.1.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/ConralNoy/DalamudPlugins/releases/download/SGuide-v1.1.1.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/ConralNoy/DalamudPlugins/releases/download/SGuide-v1.1.1.0/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1797685550,
-    "Changelog": "黑金三栏界面，支持查询 2.0～7.0 的 S 和 SS 触发条件、收藏与复制。"
+    "LastUpdate": 1797686067,
+    "Changelog": "作者更新为 phrolova，新增专属插件图标。插件功能与指令保持不变。",
+    "IconUrl": "https://raw.githubusercontent.com/ConralNoy/DalamudPlugins/main/icons/SGuide.png"
   }
 ]
