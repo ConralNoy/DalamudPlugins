@@ -4,6 +4,7 @@
 | --- | --- | --- |
 | <img src="icons/BlueBook.png" width="64" alt="蓝金魔法书"> | 青魔法图鉴 | `/bluebook` |
 | <img src="icons/SGuide.png" width="64" alt="红金狩猎兽首"> | S 怪触发手册 | `/sguide` |
+| <img src="icons/PhroGames.png" width="64" alt="phro-games"> | phro-games | `/i-ching` |
 
 在卫月设置的「实验性功能」中，将以下地址添加到自定义插件仓库，点击加号并保存。
 

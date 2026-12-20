@@ -49,5 +49,29 @@
     "LastUpdate": 1797686067,
     "Changelog": "作者更新为 phrolova，新增专属插件图标。插件功能与指令保持不变。",
     "IconUrl": "https://raw.githubusercontent.com/ConralNoy/DalamudPlugins/main/icons/SGuide.png"
+  },
+  {
+    "Author": "phrolova",
+    "Name": "phro-games",
+    "InternalName": "phro-games",
+    "AssemblyVersion": "2.0.0.0",
+    "Description": "本地插件，输入 /i-ching 打开设置。",
+    "Punchline": "黑金侧栏",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Tags": [
+      "本地"
+    ],
+    "RepoUrl": "https://github.com/ConralNoy/DalamudPlugins",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LoadPriority": 0,
+    "DownloadLinkInstall": "https://github.com/ConralNoy/DalamudPlugins/releases/download/phro-games-v2.0.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/ConralNoy/DalamudPlugins/releases/download/phro-games-v2.0.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/ConralNoy/DalamudPlugins/releases/download/phro-games-v2.0.0.0/latest.zip",
+    "DownloadCount": 0,
+    "LastUpdate": 1797763345,
+    "Changelog": "新增 phro-games。",
+    "IconUrl": "https://raw.githubusercontent.com/ConralNoy/DalamudPlugins/main/icons/PhroGames.png"
   }
 ]
