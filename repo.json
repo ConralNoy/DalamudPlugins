@@ -55,7 +55,7 @@
     "Name": "phro-games",
     "InternalName": "phro-games",
     "AssemblyVersion": "2.0.0.0",
-    "Description": "本地插件，输入 /i-ching 打开设置。",
+    "Description": "本地插件，输入 /phro 打开设置。",
     "Punchline": "黑金侧栏",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
